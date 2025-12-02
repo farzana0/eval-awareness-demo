@@ -1,0 +1,17 @@
+# Core dependencies
+numpy
+pandas
+scikit-learn
+torch
+transformers
+
+# Visualization
+matplotlib
+seaborn
+
+# Jupyter support
+jupyter
+ipykernel
+
+# Utilities
+tqdm
